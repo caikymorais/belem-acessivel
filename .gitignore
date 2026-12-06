@@ -4,3 +4,10 @@ dist/
 .env*
 
 .vercel
+
+.env
+server/.env
+server/node_modules/
+
+!.env.example
+!server/.env.example
